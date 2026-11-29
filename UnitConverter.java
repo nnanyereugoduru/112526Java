@@ -6,7 +6,7 @@ public class UnitConverter {
         Scanner input = new Scanner(System.in);
         Convert x = new Convert();       
         System.out.println(x.CF(25,-1));
-
+        input.close();
     }
 }
 // (num, -i represent from or +i represent to)
