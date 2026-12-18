@@ -24,6 +24,7 @@ public class arraylistdev1 {
         for (Integer num : list) {
             if (!newList.contains(num)){
                 newList.add(num);
+                
             }
         }
         return newList;
